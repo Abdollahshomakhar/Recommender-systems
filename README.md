@@ -10,11 +10,8 @@ This project is a **Neural Network-based Movie Recommender System** using the [M
 - [Installation](#installation)
 - [Dataset](#dataset)
 - [Project Structure](#project-structure)
-- [Usage](#usage)
-- [Model Architecture](#model-architecture)
-- [Prediction Example](#prediction-example)
 - [License](#license)
-
+-[Acknowledgements / Credits](#Acknowledgements )
 ---
 
 ## Overview
