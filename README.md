@@ -7,7 +7,6 @@ This project is a **Neural Network-based Movie Recommender System** using the [M
 ## Table of Contents
 - [Overview](#overview)
 - [Features](#features)
-- [Installation](#installation)
 - [Dataset](#dataset)
 - [Project Structure](#project-structure)
 - [License](#license)
@@ -28,15 +27,7 @@ This project implements a **collaborative filtering** recommender system enhance
 
 ---
 
-## Installation
 
-Clone the repository and install required packages:
-
-```bash
-git clone <your-repo-url>
-cd <repo-folder>
-pip install -r requirements.txt
-```
 
 Required packages:
 
